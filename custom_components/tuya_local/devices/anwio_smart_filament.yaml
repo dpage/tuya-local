@@ -1,10 +1,14 @@
-name: RGBCW filament lightbulb
+name: RGBCW lightbulb v2
 # NOTE: This device requires protocol version 3.5
 products:
   - id: lnjzzuhvokdfisnt
     manufacturer: ANWIO
     model: Smart Filament
     name: Smart Filament RGBCW bulb
+  - id: REPLACE_WITH_PRODUCT_ID
+    manufacturer: Generic
+    model: G9 RGBCW
+    name: G9 RGBCW WiFi Smart bulb
 entities:
   - entity: light
     dps:
